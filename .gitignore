@@ -1,3 +1,9 @@
+# Source code (compiled files only)
+DuctTagger.cs
+DuctTaggerApplication.cs
+DuctTagger.csproj
+DuctTagger.sln
+
 # Build results
 bin/
 obj/
